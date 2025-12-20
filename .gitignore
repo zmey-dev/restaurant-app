@@ -1,0 +1,150 @@
+# ===========================================
+# Flutter / Dart
+# ===========================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+*.dart.js
+*.dart.precompiled.js
+*.js.deps
+*.js.map
+*.part.js
+*.sum
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# ===========================================
+# IDE / Editor
+# ===========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# ===========================================
+# macOS / Windows / Linux
+# ===========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================================
+# Android
+# ===========================================
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/app/build/
+**/android/app/build/
+**/android/.gradle/
+/android/.gradle/
+/android/local.properties
+/android/key.properties
+*.jks
+*.keystore
+**/android/app/google-services.json
+
+# ===========================================
+# iOS
+# ===========================================
+**/ios/Flutter/.last_build_id
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GoogleService-Info.plist
+
+# ===========================================
+# Node.js (functions / server)
+# ===========================================
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn
+
+# ===========================================
+# Firebase
+# ===========================================
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.firebaserc
+
+# ===========================================
+# Environment / Secrets
+# ===========================================
+.env
+.env.*
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+secrets/
+credentials/
+
+# ===========================================
+# Unnecessary folders in this project
+# ===========================================
+# Duplicate font files (fonts/ is the correct location)
+/Poppins/
+
+# Unrelated Java project
+/untitled/
+
+# Firebase config backup (sensitive)
+/android and Ios files/
+
+# Claude AI folder
+/.claude/
+
+# ===========================================
+# Build outputs / Generated
+# ===========================================
+**/doc/api/
+app.*.symbols
+app.*.map.json
+
+# ===========================================
+# Logs
+# ===========================================
+*.log
+logs/
+
+# ===========================================
+# Miscellaneous
+# ===========================================
+*.class
+*.pyc
+
+# Windows reserved names
+nul
+NUL
+con
+CON
+prn
+PRN
+aux
+AUX
+*.hprof
