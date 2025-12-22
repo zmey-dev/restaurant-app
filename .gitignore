@@ -59,7 +59,7 @@ desktop.ini
 /android/key.properties
 *.jks
 *.keystore
-**/android/app/google-services.json
+# google-services.json 포함 (빌드에 필요)
 
 # ===========================================
 # iOS
@@ -70,7 +70,7 @@ desktop.ini
 **/ios/Flutter/Flutter.framework/
 **/ios/Flutter/Flutter.podspec
 **/ios/ServiceDefinitions.json
-**/ios/Runner/GoogleService-Info.plist
+# GoogleService-Info.plist 포함 (빌드에 필요)
 
 # ===========================================
 # Node.js (functions / server)

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "354134082998",
+    "project_id": "picodegallo-prod",
+    "storage_bucket": "picodegallo-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:354134082998:android:80f1a4e60e47fcc17f6d17",
+        "android_client_info": {
+          "package_name": "com.gallotexmex.picogallo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyOtxR4qwZdrSpkD8N95rroeD__08pPVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
